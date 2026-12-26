@@ -1,12 +1,18 @@
-# Results
+# Modal Analysis Results
 
-Frequency tables, mode-shape images and comparison notes.
+Store your own ANSYS exports, plots and screenshots here. Put images in `Screenshots/`.
 
-## What belongs here
+Recommended report content:
+- objective and model description;
+- material properties, especially density;
+- support/contact assumptions;
+- mesh and mesh sensitivity;
+- number of modes extracted and frequency range;
+- natural frequency table;
+- mode-shape descriptions;
+- modal participation and effective modal mass by direction;
+- pre-stress condition, if used;
+- analytical comparison and assumptions;
+- limitations and conclusions.
 
-- Clearly named files with units and a short description.
-- Generic examples that can be shared publicly.
-- Notes explaining the setup and important assumptions.
-- Results only after the model has been run and checked.
-
-Do not upload confidential company or customer files.
+Do not report mode-shape contour magnitude as actual vibration amplitude. Modal analysis alone does not establish forced-response amplitude or fatigue life.
