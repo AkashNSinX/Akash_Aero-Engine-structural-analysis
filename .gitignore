@@ -1,0 +1,24 @@
+# ANSYS project and solver files
+*.wbpj
+*.wbpz
+*.mechdb
+*.rst
+*.rth
+*.db
+*.lock
+*.out
+*.err
+*.log
+
+# MATLAB generated files
+*.asv
+*.mat
+*.fig
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Operating system
+.DS_Store
+Thumbs.db
