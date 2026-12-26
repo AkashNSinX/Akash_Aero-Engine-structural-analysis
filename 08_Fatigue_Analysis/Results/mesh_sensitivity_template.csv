@@ -1,0 +1,4 @@
+MeshCase,ElementSize_mm,ElementCount,PeakStress_MPa,PeakStrain,PredictedLife_Cycles,MaximumDamage,Converged,Notes
+Coarse,,,,,,,,
+Medium,,,,,,,,
+Fine,,,,,,,,
