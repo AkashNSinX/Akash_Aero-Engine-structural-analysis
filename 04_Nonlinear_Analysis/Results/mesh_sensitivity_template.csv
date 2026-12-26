@@ -1,0 +1,4 @@
+MeshCase,ElementSize_mm,ElementCount,MaxDisplacement_mm,MaxEquivalentStress_MPa,MaxPlasticStrain,Converged,Notes
+Coarse,,,,,,,
+Medium,,,,,,,
+Fine,,,,,,,
