@@ -1,0 +1,7 @@
+result_name,value,unit,location,load_case,mesh_level,notes
+maximum_total_deformation,,,,"",,
+maximum_equivalent_stress,,,,"",,
+maximum_principal_stress,,,,"",,
+minimum_principal_stress,,,,"",,
+maximum_elastic_strain,,,,"",,
+support_reaction,,,,"",,

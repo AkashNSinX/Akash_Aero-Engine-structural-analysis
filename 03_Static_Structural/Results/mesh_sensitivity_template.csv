@@ -1,0 +1,4 @@
+mesh_level,node_count,element_count,global_element_size,stress_at_selected_location_mpa,max_deformation_mm,notes
+coarse,,,,,,
+medium,,,,,,
+fine,,,,,,
