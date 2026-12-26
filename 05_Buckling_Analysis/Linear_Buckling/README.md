@@ -1,12 +1,16 @@
-# Linear Buckling
+# Linear Eigenvalue Buckling
 
-Eigenvalue buckling theory, setup, load multipliers and mode shapes.
+## Purpose
+Estimate idealized buckling load multipliers and identify candidate instability mode shapes.
 
-## What belongs here
+## Analysis chain
+1. Create a Static Structural analysis with the reference compressive load and realistic supports.
+2. Solve the static pre-stress state.
+3. Add a Linear Buckling system and link it to the static structural solution as the pre-stress environment.
+4. Request multiple buckling modes.
+5. Solve and review eigenvalues and mode shapes.
+6. Multiply the reference load by each relevant positive load multiplier.
+7. Compare the first relevant mode with analytical estimates where assumptions match.
 
-- Clearly named files with units and a short description.
-- Generic examples that can be shared publicly.
-- Notes explaining the setup and important assumptions.
-- Results only after the model has been run and checked.
-
-Do not upload confidential company or customer files.
+## Report
+Include reference load pattern, load multiplier, estimated critical load, mode shape, boundary conditions and limitations. State that eigenvalue buckling is an idealized linearized estimate.

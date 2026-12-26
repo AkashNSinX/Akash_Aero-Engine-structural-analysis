@@ -1,0 +1,4 @@
+Case,ImperfectionSource,Mode,Normalization,Amplitude_mm,PeakLoad_kN,Converged,Notes
+Ideal,Perfect geometry,,,,,,
+Case_B,,,,,,,
+Case_C,,,,,,,
